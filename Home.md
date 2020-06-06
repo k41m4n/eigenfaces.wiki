@@ -1,7 +1,3 @@
-Home
-================
-k41m4n
-4 June 2020
 
 R Markdown
 ----------
@@ -20,6 +16,12 @@ summary(cars)
 #>  3rd Qu.:19.0   3rd Qu.: 56.00  
 #>  Max.   :25.0   Max.   :120.00
 ```
+
+![
+E = \\frac{mc^2}{\\sqrt{1-\\frac{v^2}{c^2}}}
+](https://latex.codecogs.com/png.latex?%0AE%20%3D%20%5Cfrac%7Bmc%5E2%7D%7B%5Csqrt%7B1-%5Cfrac%7Bv%5E2%7D%7Bc%5E2%7D%7D%7D%0A "
+E = \frac{mc^2}{\sqrt{1-\frac{v^2}{c^2}}}
+")
 
 Including Plots
 ---------------

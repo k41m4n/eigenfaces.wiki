@@ -1,9 +1,7 @@
 ---
-title: "Home"
-author: "k41m4n"
-date: "4 June 2020"
 output:
-  rmarkdown::github_document 
+  rmarkdown::github_document:
+     pandoc_args: --webtex
 ---
 
 ```{r setup, include=FALSE}
@@ -11,7 +9,7 @@ knitr::opts_chunk$set(
   fig.path = "Figures/",
   comment = "#>",
   collapse = TRUE
-)
+  )
 library(knitr)
 ```
 ## R Markdown
@@ -23,6 +21,11 @@ When you click the **Knit** button a document will be generated that includes bo
 ```{r cars}
 summary(cars)
 ```
+
+$$
+E = \frac{mc^2}{\sqrt{1-\frac{v^2}{c^2}}}
+$$
+
 
 ## Including Plots
 
