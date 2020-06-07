@@ -26,8 +26,7 @@ $$
 E = \frac{mc^2}{\sqrt{1-\frac{v^2}{c^2}}}
 $$
 Let the data matrix $$\textbf{X}$$ be on $$n x p$$ size, where n is the number of samples and $$p$$ is the number of variables. Let us assume that it is centered, i.e. column means have been subtracted and are now equal to zero.
-Then the $p x p$ covariance matrix X is given by 
-$\textbf{X}$
+Then the p x p covariance matrix X is given by _X_ *X* _*X*_
 
 ## Including Plots
 
@@ -35,15 +34,6 @@ You can also embed plots, for example:
 
 ```{r pressure, echo=FALSE}
 plot(pressure)
-```
-
-```{js}
-var s = "JavaScript syntax highlighting";
-alert(s);
-```
-
-```{js}
-$('.title').css('color', 'red')
 ```
 
 
