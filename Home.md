@@ -17,25 +17,11 @@ summary(cars)
 #>  Max.   :25.0   Max.   :120.00
 ```
 
-![
-E = \\frac{mc^2}{\\sqrt{1-\\frac{v^2}{c^2}}}
-](https://latex.codecogs.com/png.latex?%0AE%20%3D%20%5Cfrac%7Bmc%5E2%7D%7B%5Csqrt%7B1-%5Cfrac%7Bv%5E2%7D%7Bc%5E2%7D%7D%7D%0A "
-E = \frac{mc^2}{\sqrt{1-\frac{v^2}{c^2}}}
-")
+![E = \\frac{mc^2}{\\sqrt{1-\\frac{v^2}{c^2}}}](https://latex.codecogs.com/png.latex?E%20%3D%20%5Cfrac%7Bmc%5E2%7D%7B%5Csqrt%7B1-%5Cfrac%7Bv%5E2%7D%7Bc%5E2%7D%7D%7D "E = \frac{mc^2}{\sqrt{1-\frac{v^2}{c^2}}}")
 
- Let the data matrix
+Let the data matrix ***X*** be *n x p* size, where *n* is the number of samples and *p* is the number of variables. Let us assume that it is centered, i.e. column means have been subtracted and are now equal to zero. Then the *p x p* covariance matrix is given by ***C***
 
-![\\textbf{X}](https://latex.codecogs.com/png.latex?%5Ctextbf%7BX%7D "\textbf{X}")
-
- be on
-
-![n x p](https://latex.codecogs.com/png.latex?n%20x%20p "n x p")
-
- size, where n is the number of samples and
-
-![p](https://latex.codecogs.com/png.latex?p "p")
-
- is the number of variables. Let us assume that it is centered, i.e. column means have been subtracted and are now equal to zero. Then the p x p covariance matrix X is given by *X* *X* **X**
+![C=](https://latex.codecogs.com/png.latex?C%3D "C=")
 
 Including Plots
 ---------------
@@ -43,5 +29,27 @@ Including Plots
 You can also embed plots, for example:
 
 ![](Figures/pressure-1.png)
+
+![\\mathbf{X} = \\left\[\\begin{array}
+{rrr}
+1 & 2 & 3 \\\\
+4 & 5 & 6 \\\\
+7 & 8 & 9
+\\end{array}\\right\]
+](https://latex.codecogs.com/png.latex?%5Cmathbf%7BX%7D%20%3D%20%5Cleft%5B%5Cbegin%7Barray%7D%0A%7Brrr%7D%0A1%20%26%202%20%26%203%20%5C%5C%0A4%20%26%205%20%26%206%20%5C%5C%0A7%20%26%208%20%26%209%0A%5Cend%7Barray%7D%5Cright%5D%0A "\mathbf{X} = \left[\begin{array}
+{rrr}
+1 & 2 & 3 \\
+4 & 5 & 6 \\
+7 & 8 & 9
+\end{array}\right]
+")
+
+![\\frac{4z^3}{16}](https://latex.codecogs.com/png.latex?%5Cfrac%7B4z%5E3%7D%7B16%7D "\frac{4z^3}{16}")
+
+![\\sum\_{i=1}^{n}\\left( \\frac{X\_i}{Y\_i} \\right)](https://latex.codecogs.com/png.latex?%5Csum_%7Bi%3D1%7D%5E%7Bn%7D%5Cleft%28%20%5Cfrac%7BX_i%7D%7BY_i%7D%20%5Cright%29 "\sum_{i=1}^{n}\left( \frac{X_i}{Y_i} \right)")
+
+![\\frac{4z^3}{16}](https://latex.codecogs.com/png.latex?%5Cfrac%7B4z%5E3%7D%7B16%7D "\frac{4z^3}{16}")
+
+![\\sqrt{b^2 - 4ac}](https://latex.codecogs.com/png.latex?%5Csqrt%7Bb%5E2%20-%204ac%7D "\sqrt{b^2 - 4ac}")
 
 Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot. try

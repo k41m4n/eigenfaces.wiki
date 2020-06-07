@@ -22,11 +22,12 @@ When you click the **Knit** button a document will be generated that includes bo
 summary(cars)
 ```
 
-$$
-E = \frac{mc^2}{\sqrt{1-\frac{v^2}{c^2}}}
-$$
-Let the data matrix $$\textbf{X}$$ be on $$n x p$$ size, where n is the number of samples and $$p$$ is the number of variables. Let us assume that it is centered, i.e. column means have been subtracted and are now equal to zero.
-Then the p x p covariance matrix X is given by _X_ *X* _*X*_
+
+$$E = \frac{mc^2}{\sqrt{1-\frac{v^2}{c^2}}}$$
+
+Let the data matrix ***X*** be *n x p* size, where *n* is the number of samples and *p* is the number of variables. Let us assume that it is centered, i.e. column means have been subtracted and are now equal to zero.
+Then the *p x p* covariance matrix is given by ***C***
+$$C=$$
 
 ## Including Plots
 
@@ -35,6 +36,20 @@ You can also embed plots, for example:
 ```{r pressure, echo=FALSE}
 plot(pressure)
 ```
+
+$$\mathbf{X} = \left[\begin{array}
+{rrr}
+1 & 2 & 3 \\
+4 & 5 & 6 \\
+7 & 8 & 9
+\end{array}\right]
+$$
+
+$$\frac{4z^3}{16}$$
+$$\sum_{i=1}^{n}\left( \frac{X_i}{Y_i} \right)$$
+$$\frac{4z^3}{16}$$
+$$\sqrt{b^2 - 4ac}$$
+
 
 
 Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot.
