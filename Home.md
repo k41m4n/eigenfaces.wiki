@@ -30,4 +30,13 @@ You can also embed plots, for example:
 
 ![](Figures/pressure-1.png)
 
+``` js
+var s = "JavaScript syntax highlighting";
+alert(s);
+```
+
+``` js
+$('.title').css('color', 'red')
+```
+
 Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot. try

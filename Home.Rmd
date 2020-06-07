@@ -35,12 +35,12 @@ You can also embed plots, for example:
 plot(pressure)
 ```
 
-```{js, echo=FALSE}
+```{js}
 var s = "JavaScript syntax highlighting";
 alert(s);
 ```
 
-```{js, echo=FALSE}
+```{js}
 $('.title').css('color', 'red')
 ```
 
