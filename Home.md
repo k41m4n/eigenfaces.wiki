@@ -23,6 +23,26 @@ E = \\frac{mc^2}{\\sqrt{1-\\frac{v^2}{c^2}}}
 E = \frac{mc^2}{\sqrt{1-\frac{v^2}{c^2}}}
 ")
 
+ Let the data matrix
+
+![\\textbf{X}](https://latex.codecogs.com/png.latex?%5Ctextbf%7BX%7D "\textbf{X}")
+
+ be on
+
+![n x p](https://latex.codecogs.com/png.latex?n%20x%20p "n x p")
+
+ size, where n is the number of samples and
+
+![p](https://latex.codecogs.com/png.latex?p "p")
+
+ is the number of variables. Let us assume that it is centered, i.e. column means have been subtracted and are now equal to zero. Then the
+
+![p x p](https://latex.codecogs.com/png.latex?p%20x%20p "p x p")
+
+ covariance matrix X is given by
+
+![\\textbf{X}](https://latex.codecogs.com/png.latex?%5Ctextbf%7BX%7D "\textbf{X}")
+
 Including Plots
 ---------------
 
