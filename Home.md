@@ -21,11 +21,11 @@ summary(cars)
 
 Let the data matrix ![\\mathbf{X}](https://latex.codecogs.com/png.latex?%5Cmathbf%7BX%7D "\mathbf{X}") be *n x p* size, where *n* is the number of samples and *p* is the number of variables. Let us assume that it is centered, i.e. column means have been subtracted and are now equal to zero. Then the *p x p* covariance matrix is given by ![\\mathbf{C}](https://latex.codecogs.com/png.latex?%5Cmathbf%7BC%7D "\mathbf{C}")
 
-![\\mathbf{C}=\\mathbf{X}^T\\mathbf{X}/(n-1).](https://latex.codecogs.com/png.latex?%5Cmathbf%7BC%7D%3D%5Cmathbf%7BX%7D%5ET%5Cmathbf%7BX%7D%2F%28n-1%29. "\mathbf{C}=\mathbf{X}^T\mathbf{X}/(n-1).")
+![\\begin{equation}\\mathbf{C}=\\mathbf{X}^T\\mathbf{X}/(n-1)\\end{equation}.](https://latex.codecogs.com/png.latex?%5Cbegin%7Bequation%7D%5Cmathbf%7BC%7D%3D%5Cmathbf%7BX%7D%5ET%5Cmathbf%7BX%7D%2F%28n-1%29%5Cend%7Bequation%7D. "\begin{equation}\mathbf{C}=\mathbf{X}^T\mathbf{X}/(n-1)\end{equation}.")
 
  As it is a square symetric matrix, it can be diagonalised as follows:
 
-![\\mathbf{C}=\\mathbf{V}\\mathbf{\\Lambda}\\mathbf{V}^T,](https://latex.codecogs.com/png.latex?%5Cmathbf%7BC%7D%3D%5Cmathbf%7BV%7D%5Cmathbf%7B%5CLambda%7D%5Cmathbf%7BV%7D%5ET%2C "\mathbf{C}=\mathbf{V}\mathbf{\Lambda}\mathbf{V}^T,")
+![\\begin{equation}\\mathbf{C}=\\mathbf{V}\\mathbf{\\Lambda}\\mathbf{V}^T\\end{equation},](https://latex.codecogs.com/png.latex?%5Cbegin%7Bequation%7D%5Cmathbf%7BC%7D%3D%5Cmathbf%7BV%7D%5Cmathbf%7B%5CLambda%7D%5Cmathbf%7BV%7D%5ET%5Cend%7Bequation%7D%2C "\begin{equation}\mathbf{C}=\mathbf{V}\mathbf{\Lambda}\mathbf{V}^T\end{equation},")
 
  where ![\\mathbf{V}](https://latex.codecogs.com/png.latex?%5Cmathbf%7BV%7D "\mathbf{V}") is a matrix orthogonal eigenvectors (each column is an eigenvector) and ![\\mathbf{\\Lambda}](https://latex.codecogs.com/png.latex?%5Cmathbf%7B%5CLambda%7D "\mathbf{\Lambda}") is a diagonal matrix with eigenvalues ![\\lambda\_i](https://latex.codecogs.com/png.latex?%5Clambda_i "\lambda_i") in the decreasing order from the largest to the smallest value on the diagonal. \#\# Including Plots
 
