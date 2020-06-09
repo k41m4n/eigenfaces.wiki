@@ -74,6 +74,6 @@ Is something people use sometimes.
 Markdown in HTML
 </dt>
 <dd>
-Does *not* work **very** well. Use HTML <em>tags</em>.
+<MATH>∫*a*<sup>b</sup>{f(x)<over>1+x} dx</MATH> <em>tags</em>.
 </dd>
 </dl>
