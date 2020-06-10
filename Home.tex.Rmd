@@ -1,7 +1,6 @@
 ---
 output:
-  rmarkdown::github_document:
-    pandoc_args: --webtex
+  rmarkdown::github_document
 ---
 
 ```{r setup, include=FALSE}
