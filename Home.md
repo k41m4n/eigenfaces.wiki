@@ -23,11 +23,37 @@ Let the data matrix ![\\mathbf{X}](https://latex.codecogs.com/png.latex?%5Cmathb
 
 ![\\mathbf{C}=\\mathbf{X}^T\\mathbf{X}/(n-1).](https://latex.codecogs.com/png.latex?%5Cmathbf%7BC%7D%3D%5Cmathbf%7BX%7D%5ET%5Cmathbf%7BX%7D%2F%28n-1%29. "\mathbf{C}=\mathbf{X}^T\mathbf{X}/(n-1).")
 
-As it is a square symetric matrix, it can be diagonalised as follows:
+As it is a square symmetric matrix, it can be diagonalised as follows:
 
 ![\\mathbf{C}=\\mathbf{V}\\mathbf{\\Lambda}\\mathbf{V}^T,](https://latex.codecogs.com/png.latex?%5Cmathbf%7BC%7D%3D%5Cmathbf%7BV%7D%5Cmathbf%7B%5CLambda%7D%5Cmathbf%7BV%7D%5ET%2C "\mathbf{C}=\mathbf{V}\mathbf{\Lambda}\mathbf{V}^T,")
 
-where ![\\mathbf{V}](https://latex.codecogs.com/png.latex?%5Cmathbf%7BV%7D "\mathbf{V}") is a matrix orthogonal eigenvectors (each column is an eigenvector) and ![\\mathbf{\\Lambda}](https://latex.codecogs.com/png.latex?%5Cmathbf%7B%5CLambda%7D "\mathbf{\Lambda}") is a diagonal matrix with eigenvalues ![\\lambda\_i](https://latex.codecogs.com/png.latex?%5Clambda_i "\lambda_i") in the decreasing order from the largest to the smallest value on the diagonal. \#\# Including Plots
+where ![\\mathbf{V}](https://latex.codecogs.com/png.latex?%5Cmathbf%7BV%7D "\mathbf{V}") is a matrix orthogonal eigenvectors (each column is an eigenvector) and ![\\mathbf{\\Lambda}](https://latex.codecogs.com/png.latex?%5Cmathbf%7B%5CLambda%7D "\mathbf{\Lambda}") is a diagonal matrix with eigenvalues ![\\lambda\_i](https://latex.codecogs.com/png.latex?%5Clambda_i "\lambda_i") in the decreasing order from the largest to the smallest value on the diagonal. The eigenvectors determine principal axes or principal directions of the data. The variables corresonding to these principal axes are known as principal components. Projections of the data on the principal axes gives scores of these principal components. The ![j](https://latex.codecogs.com/png.latex?j "j")-th principal component is given by ![j](https://latex.codecogs.com/png.latex?j "j")-th column of ![\\mathbf{XV}](https://latex.codecogs.com/png.latex?%5Cmathbf%7BXV%7D "\mathbf{XV}"). The coordinats of the ![i](https://latex.codecogs.com/png.latex?i "i")-th row of ![\\mathbf{XV}](https://latex.codecogs.com/png.latex?%5Cmathbf%7BXV%7D "\mathbf{XV}") data point in the new PC space are given by the ![i](https://latex.codecogs.com/png.latex?i "i")-th row of ![\\mathbf{XV}](https://latex.codecogs.com/png.latex?%5Cmathbf%7BXV%7D "\mathbf{XV}").
+
+If we now perform singular value decompostion of ![\\mathbf{X}](https://latex.codecogs.com/png.latex?%5Cmathbf%7BX%7D "\mathbf{X}"), we obtain a decompostion
+
+![\\mathbf{X}=\\mathbf{U}\\mathbf{S}\\mathbf{V}^T,](https://latex.codecogs.com/png.latex?%5Cmathbf%7BX%7D%3D%5Cmathbf%7BU%7D%5Cmathbf%7BS%7D%5Cmathbf%7BV%7D%5ET%2C "\mathbf{X}=\mathbf{U}\mathbf{S}\mathbf{V}^T,")
+
+ where ![\\mathbf{U}](https://latex.codecogs.com/png.latex?%5Cmathbf%7BU%7D "\mathbf{U}") is an orthonormal matrix and ![\\mathbf{S}](https://latex.codecogs.com/png.latex?%5Cmathbf%7BS%7D "\mathbf{S}") is the diagonal matrix of singular values. From here one can easily see that
+
+![\\mathbf{C}=(\\mathbf{U}\\mathbf{S}\\mathbf{V}^T)^T\\mathbf{U}\\mathbf{S}\\mathbf{V}^T/(n-1),](https://latex.codecogs.com/png.latex?%5Cmathbf%7BC%7D%3D%28%5Cmathbf%7BU%7D%5Cmathbf%7BS%7D%5Cmathbf%7BV%7D%5ET%29%5ET%5Cmathbf%7BU%7D%5Cmathbf%7BS%7D%5Cmathbf%7BV%7D%5ET%2F%28n-1%29%2C "\mathbf{C}=(\mathbf{U}\mathbf{S}\mathbf{V}^T)^T\mathbf{U}\mathbf{S}\mathbf{V}^T/(n-1),")
+
+![\\mathbf{C}=\\mathbf{V}^T\\mathbf{S}\\mathbf{U}^T\\mathbf{U}\\mathbf{S}\\mathbf{V}^T/(n-1),](https://latex.codecogs.com/png.latex?%5Cmathbf%7BC%7D%3D%5Cmathbf%7BV%7D%5ET%5Cmathbf%7BS%7D%5Cmathbf%7BU%7D%5ET%5Cmathbf%7BU%7D%5Cmathbf%7BS%7D%5Cmathbf%7BV%7D%5ET%2F%28n-1%29%2C "\mathbf{C}=\mathbf{V}^T\mathbf{S}\mathbf{U}^T\mathbf{U}\mathbf{S}\mathbf{V}^T/(n-1),")
+
+![\\mathbf{C}=\\mathbf{V}^T\\frac{\\mathbf{S}^2}{n-1}\\mathbf{V}^T,](https://latex.codecogs.com/png.latex?%5Cmathbf%7BC%7D%3D%5Cmathbf%7BV%7D%5ET%5Cfrac%7B%5Cmathbf%7BS%7D%5E2%7D%7Bn-1%7D%5Cmathbf%7BV%7D%5ET%2C "\mathbf{C}=\mathbf{V}^T\frac{\mathbf{S}^2}{n-1}\mathbf{V}^T,")
+
+ meaning that right singular vectors ![\\mathbf{V}](https://latex.codecogs.com/png.latex?%5Cmathbf%7BV%7D "\mathbf{V}") are principal directions and singular values are related to the eigenvalues of covarinace matrix via
+
+![\\lambda\_i=s\_i^2/(n-1).](https://latex.codecogs.com/png.latex?%5Clambda_i%3Ds_i%5E2%2F%28n-1%29. "\lambda_i=s_i^2/(n-1).")
+
+ Principal components are given by
+
+![\\mathbf{XV}=\\mathbf{USV}^T\\mathbf{V}=\\mathbf{US}](https://latex.codecogs.com/png.latex?%5Cmathbf%7BXV%7D%3D%5Cmathbf%7BUSV%7D%5ET%5Cmathbf%7BV%7D%3D%5Cmathbf%7BUS%7D "\mathbf{XV}=\mathbf{USV}^T\mathbf{V}=\mathbf{US}")
+
+. If ![\\mathbf{X}=\\mathbf{USV}^T](https://latex.codecogs.com/png.latex?%5Cmathbf%7BX%7D%3D%5Cmathbf%7BUSV%7D%5ET "\mathbf{X}=\mathbf{USV}^T"), then columns of ![\\mathbf{V}](https://latex.codecogs.com/png.latex?%5Cmathbf%7BV%7D "\mathbf{V}") are orthonormal fprincipal directions) determining principal axis. Columns of ![\\mathbf{US}](https://latex.codecogs.com/png.latex?%5Cmathbf%7BUS%7D "\mathbf{US}") are principal components with their scores Singular values ![s\_i](https://latex.codecogs.com/png.latex?s_i "s_i") are related to the eigenvalues ![\\lambda\_i](https://latex.codecogs.com/png.latex?%5Clambda_i "\lambda_i") of covarinace matrix ![\\mathbf{C}](https://latex.codecogs.com/png.latex?%5Cmathbf%7BC%7D "\mathbf{C}") via
+
+![\\lambda\_i=s\_i^2/(n-1).](https://latex.codecogs.com/png.latex?%5Clambda_i%3Ds_i%5E2%2F%28n-1%29. "\lambda_i=s_i^2/(n-1).")
+
+The eigenvectors \#\# Including Plots
 
 You can also embed plots, for example:
 
@@ -58,3 +84,6 @@ You can also embed plots, for example:
 Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot. try
 
 one ![e^{i\\pi} = -1](https://latex.codecogs.com/png.latex?e%5E%7Bi%5Cpi%7D%20%3D%20-1 "e^{i\pi} = -1") two
+
+This is gonna be centered!
+==========================
