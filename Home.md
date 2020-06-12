@@ -96,4 +96,4 @@ Note that the `echo = FALSE` parameter was added to the code chunk to prevent pr
 
 one ![e^{i\\pi} = -1](https://latex.codecogs.com/png.latex?e%5E%7Bi%5Cpi%7D%20%3D%20-1 "e^{i\pi} = -1") two
 
-asd cf <img src="https://math.now.sh?inline=\log\prod^N_{i}x_{i}=\sum^N_i\log{x_i}"> rsd
+asd cf <img src="https://math.now.sh?inline=\log\prod^N_{i}x_{i}=\sum^N_i\log{x_i}" style="vertical-align:baseline"> rsd
