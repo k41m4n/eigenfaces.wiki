@@ -1,7 +1,7 @@
 ---
-  output:
+output:
   github_document:
-  pandoc_args: --webtex
+    pandoc_args: --webtex
 ---
 
 ```{r setup, include=FALSE}
@@ -102,4 +102,4 @@ one $e^{i\pi} = -1$ two
 
 
 
-asd <img src="https://math.now.sh?inline=\log\prod^N_{i}x_{i}=\sum^N_i\log{x_i}"> rsd
+asd cf <img src="https://math.now.sh?inline=\log\prod^N_{i}x_{i}=\sum^N_i\log{x_i}"> rsd
